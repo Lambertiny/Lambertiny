@@ -1,4 +1,3 @@
-
 <p align="center">
   <a href="https://github.com/Lambertiny?tab=repositories">
     <img
@@ -21,10 +20,10 @@
     <img src="https://img.shields.io/badge/SELECTED_WORK-GITHUB-11131B?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/julambertiny">
-    <img src="https://img.shields.io/badge/INSTAGRAM-@JULAMBERTINY-E91E63?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-@JULAMBERTINY-11131B?style=for-the-badge&logo=instagram&logoColor=E91E63" />
   </a>
   <a href="mailto:julambertiny@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-JULAMBERTINY%40GMAIL.COM-5E2B97?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/CONTACT-JULAMBERTINY%40GMAIL.COM-11131B?style=for-the-badge&logo=gmail&logoColor=EA4335" />
   </a>
 </p>
 
@@ -120,7 +119,7 @@ A responsive proposal operations workspace for tracking client decisions, follow
 
 ## Technology Matrix
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/HTML5-11131B?style=for-the-badge&logo=html5&logoColor=E34F26" />
   <img src="https://img.shields.io/badge/CSS3-11131B?style=for-the-badge&logo=css3&logoColor=1572B6" />
   <img src="https://img.shields.io/badge/JavaScript-11131B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
@@ -134,30 +133,27 @@ A responsive proposal operations workspace for tracking client decisions, follow
   <img src="https://img.shields.io/badge/Git-11131B?style=for-the-badge&logo=git&logoColor=F05032" />
   <img src="https://img.shields.io/badge/GitHub-11131B?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-11131B?style=for-the-badge&logo=vercel&logoColor=white" />
+</div>
+
+<br>
+
+<p align="center">
+  <code>UI/UX</code> · <code>Responsive Design</code> · <code>CRM</code> · <code>Automation</code> · <code>AI-assisted workflows</code> · <code>Design Systems</code> · <code>Digital Strategy</code> · <code>Proposal Operations</code>
 </p>
-
-### Product & Systems
-
-`UI/UX` · `Responsive Design` · `CRM` · `Automation` · `AI-assisted workflows` · `Design Systems` · `Digital Strategy` · `Proposal Operations`
 
 ---
 
 ## GitHub Signal
 
-<p align="center">
+<div align="center">
   <img
-    src="https://github-readme-stats-eight-theta.vercel.app/api?username=Lambertiny&show_icons=true&theme=dark&include_all_commits=false&count_private=true&cache_seconds=1800"
+    src="https://github-readme-stats.vercel.app/api?username=Lambertiny&show_icons=true&theme=dark&include_all_commits=false&count_private=true&hide_border=true&bg_color=0D1117&title_color=FF8C42&icon_color=FF8C42"
     height="180"
-    alt="Lambertiny annual GitHub activity, including shared private contribution counts"
+    alt="GitHub Stats"
   />
-</p>
+</div>
 
-<p align="center">
-  <sub>
-    Annual activity includes the private contribution counts shared on my GitHub profile.
-    The contribution calendar also counts issues, pull requests and repository creation.
-  </sub>
-</p>
+<br>
 
 <p align="center">
   <a href="https://github.com/Lambertiny#year-list-container">
@@ -171,23 +167,12 @@ A responsive proposal operations workspace for tracking client decisions, follow
 
 ---
 
-## Currently Building
+## Build Queue & Status
 
 ```text
-LAMBERTINY / BUILD QUEUE
+LAMBERTINY // BUILD QUEUE
 
 01  BRIEF//AI             SHIPPED
 02  PULSE CRM             SHIPPED
 03  ATELIER NOIR          SHIPPED
-04  FOLLOW//UP            SHIPPED
-```
-
----
-
-<p align="center">
-  <strong>Systems · Interfaces · Intelligent Workflows</strong>
-</p>
-
-<p align="center">
-  <sub>Designed & developed by Juliana Nascimento — Lambertiny</sub>
-</p>
+04  FOLLOW//UP            IN PROGRESS
